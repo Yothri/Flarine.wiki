@@ -1,4 +1,3 @@
-# Getting Started
 Getting Flarine to work until your character is ingame is complicated. The most awkward part is modifying the actual GameClient to let it connect to your server instead of the official one.
 But also setting up the server is not that easy as of Flarine's current state.
 
