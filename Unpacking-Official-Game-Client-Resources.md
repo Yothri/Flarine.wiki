@@ -1,3 +1,7 @@
+Here is a [VIDEO](https://youtu.be/A-4dAaxNghM) demonstration how to achieve this.
+
+If you want it text explained here you go:
+
 For now, Game Client Resources are 2 different things.
 
 * ClientTexts - Those are the languages of the game
