@@ -1,2 +1,2 @@
-# Contents
-* [Getting Started](https://github.com/Yothri/Flarine/wiki/Getting-Started)
+# Welcome to Flarine's Wiki
+Just explore the pages to find out how stuff works.
