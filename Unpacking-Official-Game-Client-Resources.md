@@ -10,6 +10,7 @@ On every Android System those files are commonly located on the internal SD Card
 Now copy those files to your PC. You can do this normally by connecting your phone to PC with normal USB cable and access the internal storage. You can however also transfer it via adb pull if your internal storage driver does not work.
 
 Clone the Flarine repository (recursively!) using the following command to your PC:
+
 `git clone --recursive https://github.com/Yothri/Flarine.git`
 
 Open up the Flarine.sln solution in Visual Studio and build the solution.
